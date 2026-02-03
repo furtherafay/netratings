@@ -1,0 +1,56 @@
+/* Netflix IMDb Rating Extension - Styles */
+
+.netflix-imdb-rating {
+  /* Match Netflix metadata styling */
+  color: #fff;
+  font-size: 1vw;
+  font-weight: 400;
+  line-height: 1.4;
+  
+  /* Spacing */
+  margin-left: 0.5em;
+  padding-left: 0.5em;
+  
+  /* Visual separator */
+  border-left: 1px solid rgba(255, 255, 255, 0.3);
+  
+  /* Inline display */
+  display: inline-block;
+  
+  /* Slight glow effect for the star */
+  text-shadow: 0 0 4px rgba(255, 215, 0, 0.3);
+  
+  /* Smooth appearance */
+  opacity: 0;
+  animation: fadeIn 0.3s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive adjustments to match Netflix's responsive text */
+@media screen and (max-width: 1400px) {
+  .netflix-imdb-rating {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .netflix-imdb-rating {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .netflix-imdb-rating {
+    font-size: 10px;
+  }
+}

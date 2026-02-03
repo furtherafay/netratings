@@ -1,0 +1,14 @@
+# Chrome Extension
+*.crx
+*.pem
+
+# Icons (if not created)
+icon*.png
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
